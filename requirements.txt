@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+transformers
+torch        # agar GPU nahi hai to CPU install will still work (but heavy)
+sentencepiece
+pydantic
+python-multipart
